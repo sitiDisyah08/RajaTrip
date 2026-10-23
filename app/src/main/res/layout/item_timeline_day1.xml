@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="6dp">
+
+    <!-- 06.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="06.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Penjemputan di Bandara/Hotel Sorong"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 07.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="07.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Berangkat menuju Piaynemo"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 10.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="10.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Tiba di Piaynemo dan trekking ke puncak"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 12.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="12.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Makan siang di kapal"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 14.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="14.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Snorkeling di Arborek"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 16.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="16.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Eksplor kampung Arborek"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 18.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="18.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Check-in penginapan, makan malam"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 20.00 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="20.00"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="●"
+            android:textColor="#00616B"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Acara bebas dan istirahat"
+            android:textColor="#50677B"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

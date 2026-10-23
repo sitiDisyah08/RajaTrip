@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- HARI 1 -->
+    <include
+        layout="@layout/item_itinerary_day_header_1" />
+
+    <include
+        layout="@layout/item_timeline_day1" />
+
+    <!-- GALERI HARI 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_marginStart="55dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:src="@drawable/raja_ampat"
+            android:scaleType="centerCrop"
+            android:contentDescription="Pulau Raja Ampat" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="2dp"
+            android:src="@drawable/raja_ampat2"
+            android:scaleType="centerCrop"
+            android:contentDescription="Snorkeling Raja Ampat" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="3dp"
+            android:layout_weight="1"
+            android:src="@drawable/raja_ampat3"
+            android:scaleType="centerCrop"
+            android:contentDescription="Penginapan Raja Ampat" />
+    </LinearLayout>
+
+</LinearLayout>

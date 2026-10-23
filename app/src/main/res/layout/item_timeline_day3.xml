@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="16dp">
+
+    <include layout="@layout/item_timeline_row_0600" />
+
+    <include layout="@layout/item_timeline_row_0700" />
+
+    <include layout="@layout/item_timeline_row_1200" />
+
+    <include layout="@layout/item_timeline_row_1400" />
+
+    <include layout="@layout/item_timeline_row_1600" />
+
+</LinearLayout>

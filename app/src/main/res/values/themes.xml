@@ -1,9 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base application theme -->
     <style name="Base.Theme.RajaTrip" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Customize theme here -->
     </style>
 
+    <!-- Main application theme -->
     <style name="Theme.RajaTrip" parent="Base.Theme.RajaTrip" />
+
+    <!-- Style tab itinerary -->
+    <style name="ItineraryTab">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textColor">#64748B</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
 </resources>
