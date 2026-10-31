@@ -38,7 +38,7 @@
                     android:id="@+id/ivDetailHero"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:src="@drawable/raja_ampat"
+                    android:src="@drawable/gambar_3d2n"
                     android:scaleType="centerCrop"
                     android:contentDescription="Pemandangan Raja Ampat" />
 
