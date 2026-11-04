@@ -78,21 +78,23 @@ public class ItineraryActivity extends Activity {
             ).show();
         });
 
-        findViewById(R.id.tabItineraryFasilitas).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Fasilitas belum dibuat",
-                        Toast.LENGTH_SHORT
-                ).show()
-        );
+        findViewById(R.id.tabItineraryFasilitas).setOnClickListener(v -> {
+            Intent intent = new Intent(
+                ItineraryActivity.this,
+                FasilitasActivity.class
+            );
+            intent.putExtra("trip_title", tripTitle);
+            startActivity(intent);
+        });
 
-        findViewById(R.id.tabItineraryGaleri).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Galeri belum dibuat",
-                        Toast.LENGTH_SHORT
-                ).show()
-        );
+        findViewById(R.id.tabItineraryGaleri).setOnClickListener(v -> {
+            Intent intent = new Intent(
+                ItineraryActivity.this,
+                GaleriActivity.class
+            );
+            intent.putExtra("trip_title", tripTitle);
+            startActivity(intent);
+        });
 
         findViewById(R.id.tabItineraryUlasan).setOnClickListener(v ->
                 Toast.makeText(

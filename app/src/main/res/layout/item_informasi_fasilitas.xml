@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📍    Meeting Point\n       Bandara/Hotel Sorong"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="◷    Durasi\n       3 Hari 2 Malam"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="♟    Minimal Peserta\n       5 Orang"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="▣    Transportasi\n       Kapal Wisata"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="♙    Tipe Trip\n       Open Trip (Gabungan)"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="♙    Rekomendasi Usia\n       Di atas 5 tahun"
+        android:textColor="#243B45"
+        android:textSize="14sp"
+        android:padding="9dp" />
+
+</LinearLayout>

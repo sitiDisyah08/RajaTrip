@@ -44,6 +44,14 @@
             android:name=".ItineraryActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".FasilitasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GaleriActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
