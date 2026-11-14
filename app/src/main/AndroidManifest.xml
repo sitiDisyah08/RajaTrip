@@ -52,6 +52,10 @@
             android:name=".GaleriActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".UlasanActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

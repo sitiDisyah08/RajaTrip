@@ -96,12 +96,14 @@ public class ItineraryActivity extends Activity {
             startActivity(intent);
         });
 
-        findViewById(R.id.tabItineraryUlasan).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Ulasan belum dibuat",
-                        Toast.LENGTH_SHORT
-                ).show()
-        );
+        findViewById(R.id.tabItineraryUlasan).setOnClickListener(v -> {
+            Intent intent = new Intent(
+                ItineraryActivity.this,
+                UlasanActivity.class
+            );
+
+            intent.putExtra("trip_title", tripTitle);
+            startActivity(intent);
+        });
     }
 }
