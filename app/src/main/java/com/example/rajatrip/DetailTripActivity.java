@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Button;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -32,22 +33,25 @@ public class DetailTripActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail_trip);
 
-        // Header judul paket
+        // HEADER JUDUL PAKET
         tvDetailHeaderTitle = findViewById(R.id.tvDetailHeaderTitle);
 
-        // Tombol header
+        // TOMBOL HEADER
         View btnDetailBack = findViewById(R.id.btnDetailBack);
         btnDetailFavorite = findViewById(R.id.btnDetailFavorite);
         View btnDetailShare = findViewById(R.id.btnDetailShare);
 
-        // Tab navigasi
+        // TOMBOL PESAN SEKARANG
+        View btnPesanSekarang = findViewById(R.id.btnPesanSekarang);
+
+        // TAB NAVIGASI
         tabTentang = findViewById(R.id.tabTentang);
         tabItinerary = findViewById(R.id.tabItinerary);
         tabFasilitas = findViewById(R.id.tabFasilitas);
         tabGaleri = findViewById(R.id.tabGaleri);
         tabUlasan = findViewById(R.id.tabUlasan);
 
-        // Ambil data paket dari halaman sebelumnya
+        // AMBIL DATA PAKET DARI HALAMAN SEBELUMNYA
         Intent receivedIntent = getIntent();
 
         tripTitle = receivedIntent.getStringExtra("trip_title");
@@ -55,24 +59,27 @@ public class DetailTripActivity extends Activity {
         tripRating = receivedIntent.getStringExtra("trip_rating");
         tripLocation = receivedIntent.getStringExtra("trip_location");
 
-        // Tampilkan judul paket
+        // TAMPILKAN JUDUL PAKET
         if (tvDetailHeaderTitle != null
                 && tripTitle != null
                 && !tripTitle.trim().isEmpty()) {
+
             tvDetailHeaderTitle.setText(tripTitle);
         }
 
-        // Tombol kembali
+        // TOMBOL KEMBALI
         if (btnDetailBack != null) {
             btnDetailBack.setOnClickListener(v -> finish());
         }
 
-        // Tombol favorit
+        // TOMBOL FAVORIT
         if (btnDetailFavorite != null) {
             btnDetailFavorite.setOnClickListener(v -> {
+
                 isFavorite = !isFavorite;
 
                 btnDetailFavorite.setText(isFavorite ? "♥" : "♡");
+
                 btnDetailFavorite.setTextColor(
                         isFavorite ? 0xFFFF6B6B : 0xFFFFFFFF
                 );
@@ -87,15 +94,34 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // Tombol bagikan
+        // TOMBOL BAGIKAN
         if (btnDetailShare != null) {
             btnDetailShare.setOnClickListener(v -> shareTrip());
         }
 
-        // Halaman awal: Tentang Paket
+        // TOMBOL PESAN SEKARANG
+        if (btnPesanSekarang != null) {
+            btnPesanSekarang.setOnClickListener(v -> {
+
+                Intent intent = new Intent(
+                        DetailTripActivity.this,
+                        PesanPaketActivity.class
+                );
+
+                // KIRIM INFORMASI PAKET
+                intent.putExtra("trip_title", tripTitle);
+                intent.putExtra("trip_price", tripPrice);
+                intent.putExtra("trip_rating", tripRating);
+                intent.putExtra("trip_location", tripLocation);
+
+                startActivity(intent);
+            });
+        }
+
+        // HALAMAN AWAL: TENTANG PAKET
         updateActiveTab(R.id.tabTentang);
 
-        // Tab Tentang
+        // TAB TENTANG
         if (tabTentang != null) {
             tabTentang.setOnClickListener(v -> {
                 updateActiveTab(R.id.tabTentang);
@@ -103,9 +129,10 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // Tab Itinerary: buka halaman itinerary
+        // TAB ITINERARY
         if (tabItinerary != null) {
             tabItinerary.setOnClickListener(v -> {
+
                 updateActiveTab(R.id.tabItinerary);
 
                 Intent intent = new Intent(
@@ -122,7 +149,7 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // Tab Fasilitas
+        // TAB FASILITAS
         if (tabFasilitas != null) {
             tabFasilitas.setOnClickListener(v -> {
                 updateActiveTab(R.id.tabFasilitas);
@@ -130,7 +157,7 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // Tab Galeri
+        // TAB GALERI
         if (tabGaleri != null) {
             tabGaleri.setOnClickListener(v -> {
                 updateActiveTab(R.id.tabGaleri);
@@ -138,7 +165,7 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // Tab Ulasan
+        // TAB ULASAN
         if (tabUlasan != null) {
             tabUlasan.setOnClickListener(v -> {
                 updateActiveTab(R.id.tabUlasan);
@@ -147,8 +174,9 @@ public class DetailTripActivity extends Activity {
         }
     }
 
-    // Bagikan informasi paket
+    // BAGIKAN INFORMASI PAKET
     private void shareTrip() {
+
         String title = tripTitle != null && !tripTitle.isEmpty()
                 ? tripTitle
                 : "Open Trip Raja Ampat";
@@ -171,6 +199,7 @@ public class DetailTripActivity extends Activity {
                 + "\nRating: " + rating;
 
         Intent shareIntent = new Intent(Intent.ACTION_SEND);
+
         shareIntent.setType("text/plain");
         shareIntent.putExtra(Intent.EXTRA_TEXT, message);
 
@@ -180,16 +209,20 @@ public class DetailTripActivity extends Activity {
         ));
     }
 
-    // Gulir ke bagian tertentu
+    // GULIR KE BAGIAN TERTENTU
     private void scrollToSection(int sectionId) {
+
         View section = findViewById(sectionId);
-        ScrollView scrollView = findViewById(R.id.detailContentScroll);
+
+        ScrollView scrollView =
+                findViewById(R.id.detailContentScroll);
 
         if (section == null || scrollView == null) {
             return;
         }
 
         scrollView.post(() -> {
+
             int[] scrollPosition = new int[2];
             int[] sectionPosition = new int[2];
 
@@ -200,12 +233,16 @@ public class DetailTripActivity extends Activity {
                     + sectionPosition[1]
                     - scrollPosition[1];
 
-            scrollView.smoothScrollTo(0, Math.max(0, targetY));
+            scrollView.smoothScrollTo(
+                    0,
+                    Math.max(0, targetY)
+            );
         });
     }
 
-    // Atur warna dan ketebalan tab aktif
+    // ATUR WARNA DAN KETEBALAN TAB AKTIF
     private void updateActiveTab(int selectedTabId) {
+
         TextView[] tabs = {
                 tabTentang,
                 tabItinerary,
@@ -215,6 +252,7 @@ public class DetailTripActivity extends Activity {
         };
 
         for (TextView tab : tabs) {
+
             if (tab == null) {
                 continue;
             }

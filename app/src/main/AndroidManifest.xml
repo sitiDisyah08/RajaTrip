@@ -7,6 +7,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RajaTrip">
 
+        <!-- SPLASH SCREEN -->
         <activity
             android:name=".SplashActivity"
             android:exported="true">
@@ -16,12 +17,9 @@
             </intent-filter>
         </activity>
 
+        <!-- AUTENTIKASI -->
         <activity
             android:name=".LoginActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".MainActivity"
             android:exported="false" />
 
         <activity
@@ -32,6 +30,12 @@
             android:name=".ForgotPasswordActivity"
             android:exported="false" />
 
+        <!-- HALAMAN UTAMA -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- OPEN TRIP -->
         <activity
             android:name=".OpenTripActivity"
             android:exported="false" />
@@ -40,6 +44,17 @@
             android:name=".DetailTripActivity"
             android:exported="false" />
 
+        <!-- PEMESANAN PAKET -->
+        <activity
+            android:name=".PesanPaketActivity"
+            android:exported="false" />
+
+        <!-- PEMBAYARAN -->
+        <activity
+            android:name=".PembayaranActivity"
+            android:exported="false" />
+
+        <!-- DETAIL INFORMASI TRIP -->
         <activity
             android:name=".ItineraryActivity"
             android:exported="false" />
@@ -54,6 +69,18 @@
 
         <activity
             android:name=".UlasanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".InstruksiPembayaranActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KonfirmasiPembayaranActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PesananSayaActivity"
             android:exported="false" />
 
     </application>

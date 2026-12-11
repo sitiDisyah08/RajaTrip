@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F8F7">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:background="#005B59"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/btnKembaliInstruksi"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="36sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Instruksi Pembayaran"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- COUNTDOWN -->
+            <TextView
+                android:id="@+id/tvTimerPembayaran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#E3F5F2"
+                android:padding="16dp"
+                android:text="Selesaikan pembayaran dalam&#10;30 menit 00 detik"
+                android:textColor="#005B59"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- DETAIL PAKET -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="#FFFFFF"
+                android:elevation="3dp"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="115dp"
+                    android:layout_height="109dp"
+                    android:background="@drawable/bg_gambar_oval"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/raja_ampat2" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvNamaPaketInstruksi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Open Trip Raja Ampat 3D2N"
+                        android:textColor="#101828"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvLokasiInstruksi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Raja Ampat, Papua Barat"
+                        android:textColor="#344054"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvTanggalInstruksi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Tanggal perjalanan"
+                        android:textColor="#344054"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvPesertaInstruksi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="5 Orang"
+                        android:textColor="#344054"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- METODE PEMBAYARAN -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Metode Pembayaran"
+                android:textColor="#101828"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvMetodeInstruksi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:elevation="2dp"
+                android:padding="14dp"
+                android:text="Bank Transfer - BCA"
+                android:textColor="#101828"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- DETAIL PEMBAYARAN -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Detail Pembayaran"
+                android:textColor="#101828"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total Pembayaran"
+                    android:textColor="#344054"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvTotalInstruksi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Rp 17.500.000"
+                    android:textColor="#005B59"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Kode Unik"
+                    android:textColor="#344054"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvKodeUnik"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="123"
+                    android:textColor="#101828"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="#E3F5F2"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Total yang Harus Dibayar"
+                        android:textColor="#101828"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvTotalHarusDibayar"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="Rp 17.500.123"
+                        android:textColor="#005B59"
+                        android:textSize="23sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- REKENING TUJUAN -->
+            <TextView
+                android:id="@+id/tvJudulTransfer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Transfer ke Rekening Berikut"
+                android:textColor="#101828"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/tvNamaBankInstruksi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="BCA (Bank Central Asia)"
+                    android:textColor="#101828"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Nomor Rekening"
+                    android:textColor="#475467"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvNomorRekeningInstruksi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1234567890"
+                    android:textColor="#101828"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Atas Nama"
+                    android:textColor="#475467"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvAtasNamaInstruksi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="RajaTrip Tour &amp; Travel"
+                    android:textColor="#101828"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- PANDUAN PEMBAYARAN -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Panduan Pembayaran"
+                android:textColor="#101828"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:elevation="2dp"
+                android:padding="14dp"
+                android:text="1. Buka aplikasi mobile banking atau ATM.&#10;&#10;2. Pilih menu transfer sesuai metode pembayaran.&#10;&#10;3. Masukkan nomor rekening dan nominal pembayaran dengan benar.&#10;&#10;4. Selesaikan transaksi dan simpan bukti pembayaran."
+                android:textColor="#101828"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- TOMBOL BAWAH -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:background="#F7F8F7">
+
+        <Button
+            android:id="@+id/btnSayaSudahBayar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:backgroundTint="#005B59"
+            android:text="Saya Sudah Bayar"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBatalkanPesanan"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#FFFFFF"
+            android:text="Batalkan Pesanan"
+            android:textAllCaps="false"
+            android:textColor="#005B59"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+</LinearLayout>
