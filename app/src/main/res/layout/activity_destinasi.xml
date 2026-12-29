@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="16dp"
+        android:background="#FFFFFF">
+
+        <!-- BRAND -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RajaTrip"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:letterSpacing="0.05" />
+
+        <!-- HEADER TITLE DINAMIS -->
+        <TextView
+            android:id="@+id/tvHeaderDestinasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Destinasi"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#032344"
+            android:layout_marginTop="6dp" />
+
+        <!-- HEADER SUBTITLE DINAMIS -->
+        <TextView
+            android:id="@+id/tvSubHeaderDestinasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Temukan keindahan alam Raja Ampat"
+            android:textSize="14sp"
+            android:textColor="#7A869A"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- SEARCH BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="10dp">
+
+        <EditText
+            android:id="@+id/etSearchDestinasi"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_search"
+            android:hint="Cari destinasi..."
+            android:textSize="14sp"
+            android:textColor="#032344"
+            android:textColorHint="#9AA5B1"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:singleLine="true"
+            android:inputType="text" />
+
+        <ImageView
+            android:id="@+id/btnFilterDestinasi"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="10dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_filter"
+            android:src="@drawable/ic_filter"
+            android:contentDescription="Filter Destinasi"
+            app:tint="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- CATEGORY NAVIGATION -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:fillViewport="false"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- SEMUA -->
+            <TextView
+                android:id="@+id/btnKategoriSemua"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Semua"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_kategori_aktif" />
+
+            <!-- PULAU -->
+            <TextView
+                android:id="@+id/btnKategoriPulau"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Pulau"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#032344"
+                android:background="@drawable/bg_kategori" />
+
+            <!-- SNORKELING -->
+            <TextView
+                android:id="@+id/btnKategoriSnorkeling"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Snorkeling"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#032344"
+                android:background="@drawable/bg_kategori" />
+
+            <!-- TREKKING -->
+            <TextView
+                android:id="@+id/btnKategoriTrekking"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Trekking"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#032344"
+                android:background="@drawable/bg_kategori" />
+
+            <!-- SPOT FOTO -->
+            <TextView
+                android:id="@+id/btnKategoriSpotFoto"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="Spot Foto"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#032344"
+                android:background="@drawable/bg_kategori" />
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <!-- LIST TITLE -->
+    <TextView
+        android:id="@+id/tvJudulListDestinasi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Destinasi Populer"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#032344"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="10dp" />
+
+    <!-- DESTINASI RECYCLERVIEW -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDestinasi"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+    <!-- BOTTOM NAVIGATION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <!-- BERANDA -->
+        <LinearLayout
+            android:id="@+id/navBeranda"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_home"
+                android:contentDescription="Beranda"
+                app:tint="#8A96A8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beranda"
+                android:textSize="10sp"
+                android:textColor="#8A96A8"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- DESTINASI -->
+        <LinearLayout
+            android:id="@+id/navDestinasi"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_location"
+                android:contentDescription="Destinasi"
+                app:tint="#2196F3" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Destinasi"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- PAKET TRIP -->
+        <LinearLayout
+            android:id="@+id/navPaketTrip"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_trip"
+                android:contentDescription="Paket Trip"
+                app:tint="#8A96A8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Paket Trip"
+                android:textSize="10sp"
+                android:textColor="#8A96A8"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- PESANAN -->
+        <LinearLayout
+            android:id="@+id/navPesanan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_booking"
+                android:contentDescription="Pesanan"
+                app:tint="#8A96A8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pesanan"
+                android:textSize="10sp"
+                android:textColor="#8A96A8"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- PROFIL -->
+        <LinearLayout
+            android:id="@+id/navProfil"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_profile"
+                android:contentDescription="Profil"
+                app:tint="#8A96A8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profil"
+                android:textSize="10sp"
+                android:textColor="#8A96A8"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

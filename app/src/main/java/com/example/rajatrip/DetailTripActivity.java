@@ -129,16 +129,32 @@ public class DetailTripActivity extends Activity {
             });
         }
 
-        // TAB ITINERARY
+
+// TAB ITINERARY
         if (tabItinerary != null) {
             tabItinerary.setOnClickListener(v -> {
 
                 updateActiveTab(R.id.tabItinerary);
 
-                Intent intent = new Intent(
+                Intent intent;
+
+                // Jika paket 4D3N, buka halaman itinerary baru
+                if (tripTitle != null &&
+                    tripTitle.toUpperCase().contains("4D3N")) {
+
+                    intent = new Intent(
+                        DetailTripActivity.this,
+                        Itinerary4D3NActivity.class
+                    );
+
+                } else {
+
+                    // Paket 3D2N tetap menggunakan halaman lama
+                    intent = new Intent(
                         DetailTripActivity.this,
                         ItineraryActivity.class
-                );
+                    );
+                }
 
                 intent.putExtra("trip_title", tripTitle);
                 intent.putExtra("trip_price", tripPrice);

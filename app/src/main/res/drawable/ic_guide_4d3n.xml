@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Kepala -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M12,2C9.79,2 8,3.79 8,6C8,8.21 9.79,10 12,10C14.21,10 16,8.21 16,6C16,3.79 14.21,2 12,2Z" />
+
+    <!-- Badan -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M12,11C7.58,11 4,13.24 4,16L4,21L20,21L20,16C20,13.24 16.42,11 12,11Z" />
+
+    <!-- Tanda pemandu -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,13L13,13L13,17L11,17Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,18L14,18L14,19L10,19Z" />
+
+</vector>

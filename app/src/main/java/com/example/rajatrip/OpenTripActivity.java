@@ -1,4 +1,3 @@
-
 package com.example.rajatrip;
 
 import android.app.Activity;
@@ -39,13 +38,13 @@ public class OpenTripActivity extends Activity {
         int image;
 
         Trip(
-                String type,
-                String title,
-                String price,
-                String duration,
-                String rating,
-                String facilities,
-                int image
+            String type,
+            String title,
+            String price,
+            String duration,
+            String rating,
+            String facilities,
+            int image
         ) {
             this.type = type;
             this.title = title;
@@ -77,7 +76,7 @@ public class OpenTripActivity extends Activity {
 
         // Tombol kembali
         findViewById(R.id.btnBackOpenTrip).setOnClickListener(v ->
-                finish()
+            finish()
         );
 
         // Mengatur filter dan pencarian
@@ -86,43 +85,43 @@ public class OpenTripActivity extends Activity {
 
         // Navigasi Home
         findViewById(R.id.navHomeOpenTrip).setOnClickListener(v ->
-                finish()
+            finish()
         );
 
         // Navigasi Paket
         findViewById(R.id.navPaketOpenTrip).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Kamu berada di halaman Open Trip",
-                        Toast.LENGTH_SHORT
-                ).show()
+            Toast.makeText(
+                this,
+                "Kamu berada di halaman Open Trip",
+                Toast.LENGTH_SHORT
+            ).show()
         );
 
         // Navigasi Destinasi
         findViewById(R.id.navDestinasiOpenTrip).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Destinasi belum dihubungkan",
-                        Toast.LENGTH_SHORT
-                ).show()
+            Toast.makeText(
+                this,
+                "Halaman Destinasi belum dihubungkan",
+                Toast.LENGTH_SHORT
+            ).show()
         );
 
         // Navigasi Pesanan
         findViewById(R.id.navPesananOpenTrip).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Pesanan belum dihubungkan",
-                        Toast.LENGTH_SHORT
-                ).show()
+            Toast.makeText(
+                this,
+                "Halaman Pesanan belum dihubungkan",
+                Toast.LENGTH_SHORT
+            ).show()
         );
 
         // Navigasi Profil
         findViewById(R.id.navProfilOpenTrip).setOnClickListener(v ->
-                Toast.makeText(
-                        this,
-                        "Halaman Profil belum dihubungkan",
-                        Toast.LENGTH_SHORT
-                ).show()
+            Toast.makeText(
+                this,
+                "Halaman Profil belum dihubungkan",
+                Toast.LENGTH_SHORT
+            ).show()
         );
     }
 
@@ -132,43 +131,43 @@ public class OpenTripActivity extends Activity {
         trips.clear();
 
         trips.add(new Trip(
-                "3D2N",
-                "Open Trip Raja Ampat 3D2N",
-                "Rp3.500.000",
-                "3 Hari • 2 Malam",
-                "4.9 (1.2k ulasan)",
-                "▣ 3 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♧ Snorkeling & Diving",
-                R.drawable.gambar_trip_3d2n
+            "3D2N",
+            "Open Trip Raja Ampat 3D2N",
+            "Rp3.500.000",
+            "3 Hari • 2 Malam",
+            "4.9 (1.2k ulasan)",
+            "▣ 3 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♧ Snorkeling & Diving",
+            R.drawable.gambar_trip_3d2n
         ));
 
         trips.add(new Trip(
-                "4D3N",
-                "Open Trip Raja Ampat 4D3N",
-                "Rp4.800.000",
-                "4 Hari • 3 Malam",
-                "4.8 (856 ulasan)",
-                "▣ 4 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♦ Destinasi Lengkap",
-                R.drawable.raja_ampat3
+            "4D3N",
+            "Open Trip Raja Ampat 4D3N",
+            "Rp5.500.000",
+            "4 Hari • 3 Malam",
+            "4.8 (856 ulasan)",
+            "▣ 4 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♦ Destinasi Lengkap",
+            R.drawable.raja_ampat3
         ));
 
         trips.add(new Trip(
-                "5D4N",
-                "Open Trip Misool 5D4N",
-                "Rp6.500.000",
-                "5 Hari • 4 Malam",
-                "4.7 (642 ulasan)",
-                "▣ 5 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♧ Snorkeling & Diving",
-                R.drawable.raja_ampat2
+            "5D4N",
+            "Open Trip Misool 5D4N",
+            "Rp6.500.000",
+            "5 Hari • 4 Malam",
+            "4.7 (642 ulasan)",
+            "▣ 5 Hari   •   ⚓ Kapal Wisata   •   ♨ Makan 3x Sehari   •   ♧ Snorkeling & Diving",
+            R.drawable.raja_ampat2
         ));
 
         trips.add(new Trip(
-                "Private Trip",
-                "Private Trip Raja Ampat",
-                "Rp7.500.000",
-                "Paket privat",
-                "5.0 (Paket contoh)",
-                "▣ Jadwal fleksibel   •   ⛴ Kapal privat   •   ◉ Destinasi pilihan",
-                R.drawable.raja_ampat
+            "Private Trip",
+            "Private Trip Raja Ampat",
+            "Rp7.500.000",
+            "Paket privat",
+            "5.0 (Paket contoh)",
+            "▣ Jadwal fleksibel   •   ⛴ Kapal privat   •   ◉ Destinasi pilihan",
+            R.drawable.raja_ampat
         ));
     }
 
@@ -178,9 +177,9 @@ public class OpenTripActivity extends Activity {
         tripList.removeAllViews();
 
         String keyword = etSearchTrip.getText()
-                .toString()
-                .trim()
-                .toLowerCase(Locale.ROOT);
+            .toString()
+            .trim()
+            .toLowerCase(Locale.ROOT);
 
         LayoutInflater inflater = LayoutInflater.from(this);
 
@@ -190,14 +189,14 @@ public class OpenTripActivity extends Activity {
 
             // Memeriksa filter paket
             boolean matchesFilter =
-                    activeFilter.equals("Semua")
-                            || activeFilter.equals(trip.type);
+                activeFilter.equals("Semua")
+                    || activeFilter.equals(trip.type);
 
             // Memeriksa kata pencarian
             boolean matchesSearch =
-                    trip.title.toLowerCase(Locale.ROOT).contains(keyword)
-                            || trip.type.toLowerCase(Locale.ROOT).contains(keyword)
-                            || "raja ampat papua barat".contains(keyword);
+                trip.title.toLowerCase(Locale.ROOT).contains(keyword)
+                    || trip.type.toLowerCase(Locale.ROOT).contains(keyword)
+                    || "raja ampat papua barat".contains(keyword);
 
             if (!matchesFilter || !matchesSearch) {
                 continue;
@@ -205,9 +204,9 @@ public class OpenTripActivity extends Activity {
 
             // Memuat layout kartu paket
             View card = inflater.inflate(
-                    R.layout.item_open_trip,
-                    tripList,
-                    false
+                R.layout.item_open_trip,
+                tripList,
+                false
             );
 
             // Inisialisasi komponen kartu
@@ -253,11 +252,34 @@ public class OpenTripActivity extends Activity {
     // Membuka halaman detail paket
     private void openTripDetail(Trip trip) {
 
-        Intent intent = new Intent(
+        Intent intent;
+
+        if (trip.type.equalsIgnoreCase("5D4N")) {
+
+            // Paket 5D4N menuju DetailTrip5D4NActivity
+            intent = new Intent(
+                OpenTripActivity.this,
+                DetailTrip5D4NActivity.class
+            );
+
+        } else if (trip.type.equalsIgnoreCase("4D3N")) {
+
+            // Paket 4D3N tetap menuju DetailTrip4D3NActivity
+            intent = new Intent(
+                OpenTripActivity.this,
+                DetailTrip4D3NActivity.class
+            );
+
+        } else {
+
+            // Paket 3D2N tetap menuju DetailTripActivity
+            intent = new Intent(
                 OpenTripActivity.this,
                 DetailTripActivity.class
-        );
+            );
+        }
 
+        // Mengirim data paket ke halaman detail
         intent.putExtra("trip_type", trip.type);
         intent.putExtra("trip_title", trip.title);
         intent.putExtra("trip_price", trip.price);
@@ -302,19 +324,19 @@ public class OpenTripActivity extends Activity {
     private void updateFilterStyles() {
 
         int[] ids = {
-                R.id.filterSemua,
-                R.id.filter3D2N,
-                R.id.filter4D3N,
-                R.id.filter5D4N,
-                R.id.filterPrivate
+            R.id.filterSemua,
+            R.id.filter3D2N,
+            R.id.filter4D3N,
+            R.id.filter5D4N,
+            R.id.filterPrivate
         };
 
         String[] names = {
-                "Semua",
-                "3D2N",
-                "4D3N",
-                "5D4N",
-                "Private Trip"
+            "Semua",
+            "3D2N",
+            "4D3N",
+            "5D4N",
+            "Private Trip"
         };
 
         for (int i = 0; i < ids.length; i++) {
@@ -328,13 +350,13 @@ public class OpenTripActivity extends Activity {
             boolean selected = names[i].equals(activeFilter);
 
             view.setBackgroundResource(
-                    selected
-                            ? R.drawable.bg_filter_active
-                            : R.drawable.bg_filter_inactive
+                selected
+                    ? R.drawable.bg_filter_active
+                    : R.drawable.bg_filter_inactive
             );
 
             view.setTextColor(
-                    selected ? 0xFFFFFFFF : 0xFF17212B
+                selected ? 0xFFFFFFFF : 0xFF17212B
             );
         }
     }
@@ -346,19 +368,19 @@ public class OpenTripActivity extends Activity {
 
             @Override
             public void beforeTextChanged(
-                    CharSequence s,
-                    int start,
-                    int count,
-                    int after
+                CharSequence s,
+                int start,
+                int count,
+                int after
             ) {
             }
 
             @Override
             public void onTextChanged(
-                    CharSequence s,
-                    int start,
-                    int before,
-                    int count
+                CharSequence s,
+                int start,
+                int before,
+                int count
             ) {
                 showTrips();
             }

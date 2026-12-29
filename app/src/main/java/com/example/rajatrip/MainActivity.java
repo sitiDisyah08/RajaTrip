@@ -20,35 +20,60 @@ public class MainActivity extends AppCompatActivity {
         if (menuOpenTrip != null) {
             menuOpenTrip.setOnClickListener(v -> {
                 Intent intent = new Intent(
-                        MainActivity.this,
-                        OpenTripActivity.class
+                    MainActivity.this,
+                    OpenTripActivity.class
+                );
+                startActivity(intent);
+            });
+        }
+
+        // Menu Destinasi: membuka halaman DestinasiActivity
+        View menuDestinasi = findViewById(R.id.menuDestinasi);
+
+        if (menuDestinasi != null) {
+            menuDestinasi.setOnClickListener(v -> {
+                Intent intent = new Intent(
+                    MainActivity.this,
+                    DestinasiActivity.class
                 );
                 startActivity(intent);
             });
         }
 
         // Menu pintasan lainnya
-        setClick(R.id.menuDestinasi, "Halaman Destinasi");
         setClick(R.id.menuJadwal, "Jadwal perjalanan");
         setClick(R.id.menuPeta, "Peta Wisata");
 
         // Navigasi bawah
         setClick(R.id.navHome, "Kamu berada di Beranda");
-        setClick(R.id.navDestinasi, "Halaman Destinasi");
 
-        // Navigasi Paket Trip juga membuka halaman Open Trip
-        View navPaketTrip = findViewById(R.id.navPaketTrip);
+        // Navigasi Destinasi: membuka DestinasiActivity
+        View navDestinasi = findViewById(R.id.navDestinasi);
 
-        if (navPaketTrip != null) {
-            navPaketTrip.setOnClickListener(v -> {
+        if (navDestinasi != null) {
+            navDestinasi.setOnClickListener(v -> {
                 Intent intent = new Intent(
-                        MainActivity.this,
-                        OpenTripActivity.class
+                    MainActivity.this,
+                    DestinasiActivity.class
                 );
                 startActivity(intent);
             });
         }
 
+        // Navigasi Paket Trip: membuka OpenTripActivity
+        View navPaketTrip = findViewById(R.id.navPaketTrip);
+
+        if (navPaketTrip != null) {
+            navPaketTrip.setOnClickListener(v -> {
+                Intent intent = new Intent(
+                    MainActivity.this,
+                    OpenTripActivity.class
+                );
+                startActivity(intent);
+            });
+        }
+
+        // Navigasi lainnya
         setClick(R.id.navPesanan, "Halaman Pesanan");
         setClick(R.id.navProfil, "Halaman Profil");
 
@@ -65,11 +90,11 @@ public class MainActivity extends AppCompatActivity {
 
         if (view != null) {
             view.setOnClickListener(v ->
-                    Toast.makeText(
-                            MainActivity.this,
-                            message,
-                            Toast.LENGTH_SHORT
-                    ).show()
+                Toast.makeText(
+                    MainActivity.this,
+                    message,
+                    Toast.LENGTH_SHORT
+                ).show()
             );
         }
     }
@@ -81,8 +106,8 @@ public class MainActivity extends AppCompatActivity {
         if (view != null) {
             view.setOnClickListener(v -> {
                 Intent intent = new Intent(
-                        MainActivity.this,
-                        OpenTripActivity.class
+                    MainActivity.this,
+                    OpenTripActivity.class
                 );
                 startActivity(intent);
             });

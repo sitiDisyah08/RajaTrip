@@ -83,6 +83,51 @@
             android:name=".PesananSayaActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".Itinerary4D3NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Fasilitas4D3NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Galeri4D3NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Ulasan4D3NActivity"
+            android:exported="false" />
+
+
+        <activity
+            android:name=".DetailTrip4D3NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Itinerary5D4NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Fasilitas5D4NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Galeri5D4NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".Ulasan5D4NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetailTrip5D4NActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DestinasiActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

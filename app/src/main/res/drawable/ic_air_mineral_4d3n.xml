@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Tutup botol -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M9,2L15,2L15,4L9,4Z" />
+
+    <!-- Leher botol -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M10,4L14,4L14,7L10,7Z" />
+
+    <!-- Badan botol -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M8,7L16,7L17,10L17,21L7,21L7,10Z" />
+
+    <!-- Label botol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,12L16,12L16,16L8,16Z" />
+
+    <!-- Tetes air -->
+    <path
+        android:fillColor="#007985"
+        android:pathData="M12,12.5C11.2,13.6 10.5,14.3 10.5,15.1C10.5,16 11.2,16.5 12,16.5C12.8,16.5 13.5,16 13.5,15.1C13.5,14.3 12.8,13.6 12,12.5Z" />
+
+</vector>
